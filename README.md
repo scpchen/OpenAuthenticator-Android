@@ -36,6 +36,8 @@
 
 从 [Releases](../../releases) 下载 APK，或在本地构建（见下文）。APK 使用 debug 证书签名，安装时需允许「安装未知来源应用」。
 
+每次推送到 `main` 分支，GitHub Actions 会自动运行单元测试、构建 APK 并发布到 Releases（工作流见 `.github/workflows/release.yml`，发行说明见 `.github/RELEASE_NOTES.md`）。
+
 ## 从鸿蒙版迁移数据
 
 1. 鸿蒙版：我的 → 备份导出 → 选择全部令牌 → 导出 JSON，把文件传到安卓手机；
