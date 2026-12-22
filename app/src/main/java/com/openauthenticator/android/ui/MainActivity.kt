@@ -315,7 +315,7 @@ class MainActivity : AppCompatActivity() {
                 refreshTokens()
                 Ui.toast(this, I18n.t("已删除"))
             }
-        }
+        })
         Ui.showSheet(this, token.displayName(Theme.english), items)
     }
 
