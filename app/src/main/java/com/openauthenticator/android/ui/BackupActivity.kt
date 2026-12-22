@@ -248,7 +248,7 @@ class BackupActivity : AppCompatActivity() {
         val current = app.tokenStore.load()
         val merged = ImportExport.mergeImportedTokens(allRecords, current)
         if (!app.tokenStore.save(merged.tokens)) {
-            Ui.toast(this, I18n.t("保存失败，请重试")).toString()
+            Ui.toast(this, I18n.t("保存失败，请重试"))
             return
         }
         val parts = ArrayList<String>()
